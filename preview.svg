@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260">
+  <title>Antigravity 在连续调用工具时简短汇报进度</title>
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.4" fill="#87a0da" opacity=".46"/></pattern>
+  </defs>
+  <rect width="640" height="260" rx="20" fill="#e4ebff"/>
+  <rect width="640" height="260" rx="20" fill="url(#dots)"/>
+  <g stroke="#294575" stroke-width="3" stroke-linejoin="round">
+    <rect x="35" y="32" width="582" height="208" rx="16" fill="#92abe8"/>
+    <rect x="27" y="24" width="582" height="208" rx="16" fill="#fcfcff"/>
+    <path d="M28 67h580"/>
+    <path d="M66 89v111" stroke="#b4c6e9"/>
+    <path d="M116 122h439a11 11 0 0 1 11 11v29a11 11 0 0 1-11 11H116a11 11 0 0 1-11-11v-9l-11-9 11-5v-6a11 11 0 0 1 11-11Z" fill="#d6f3e8" stroke="#39796f"/>
+  </g>
+  <g fill="#5878af"><circle cx="52" cy="46" r="6"/><circle cx="72" cy="46" r="6" opacity=".72"/><circle cx="92" cy="46" r="6" opacity=".48"/></g>
+  <g fill="#6386c7"><circle cx="66" cy="95" r="8"/><circle cx="66" cy="201" r="8"/></g>
+  <circle cx="66" cy="146" r="14" fill="#d6f3e8" stroke="#39796f" stroke-width="3"/>
+  <path d="M60 145l5 5 8-9" fill="none" stroke="#23675b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Consolas, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="23" fill="#263e67">
+    <text x="127" y="54" font-weight="bold">Antigravity</text>
+    <text x="587" y="54" text-anchor="end" fill="#526d9c">PreInvocation</text>
+    <text x="104" y="103">读取配置 · 比对日志</text>
+    <text x="127" y="155" fill="#1e5a50" font-weight="bold">找到两处重复配置，正在逐个验证。</text>
+    <text x="104" y="209">运行检查</text>
+    <g fill="#5979b0"><circle cx="218" cy="201" r="4"/><circle cx="232" cy="201" r="4" opacity=".66"/><circle cx="246" cy="201" r="4" opacity=".35"/></g>
+  </g>
+</svg>

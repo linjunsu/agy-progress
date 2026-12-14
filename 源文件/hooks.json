@@ -1,0 +1,12 @@
+{
+  "silent-turn-nudge": {
+    "enabled": true,
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python hooks/silent_turn_nudge.py",
+        "timeout": 5
+      }
+    ]
+  }
+}
